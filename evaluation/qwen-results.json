@@ -1,0 +1,230 @@
+{
+  "router": "motordesk-qwen",
+  "passed": 17,
+  "total": 18,
+  "median_ms": 2473.87,
+  "cases": [
+    {
+      "id": "model_ru",
+      "passed": true,
+      "expected": {
+        "action": "search_inventory",
+        "car": "camry"
+      },
+      "actual": {
+        "action": "search_inventory",
+        "car": "camry"
+      },
+      "ms": 6037.61
+    },
+    {
+      "id": "budget_sedan",
+      "passed": true,
+      "expected": {
+        "action": "search_inventory",
+        "body": "sedan",
+        "budget": 2300000
+      },
+      "actual": {
+        "action": "search_inventory",
+        "budget": 2300000,
+        "body": "sedan"
+      },
+      "ms": 2312.83
+    },
+    {
+      "id": "suv_cap",
+      "passed": true,
+      "expected": {
+        "action": "search_inventory",
+        "body": "suv",
+        "budget": 2000000
+      },
+      "actual": {
+        "action": "search_inventory",
+        "budget": 2000000,
+        "body": "suv"
+      },
+      "ms": 2616.43
+    },
+    {
+      "id": "budget_digits",
+      "passed": true,
+      "expected": {
+        "action": "search_inventory",
+        "budget": 1500000
+      },
+      "actual": {
+        "action": "search_inventory",
+        "budget": 1500000
+      },
+      "ms": 2188.26
+    },
+    {
+      "id": "catalog_ru",
+      "passed": true,
+      "expected": {
+        "action": "search_inventory"
+      },
+      "actual": {
+        "action": "search_inventory"
+      },
+      "ms": 2409.18
+    },
+    {
+      "id": "drive_kia",
+      "passed": true,
+      "expected": {
+        "action": "offer_slots",
+        "car": "k5"
+      },
+      "actual": {
+        "action": "offer_slots",
+        "car": "k5"
+      },
+      "ms": 1905.61
+    },
+    {
+      "id": "drive_vesta",
+      "passed": true,
+      "expected": {
+        "action": "offer_slots",
+        "car": "vesta"
+      },
+      "actual": {
+        "action": "offer_slots",
+        "car": "vesta"
+      },
+      "ms": 2028.53
+    },
+    {
+      "id": "model_alias",
+      "passed": true,
+      "expected": {
+        "action": "search_inventory",
+        "car": "tiguan"
+      },
+      "actual": {
+        "action": "search_inventory",
+        "car": "tiguan"
+      },
+      "ms": 2750.96
+    },
+    {
+      "id": "suv_en",
+      "passed": true,
+      "expected": {
+        "action": "search_inventory",
+        "body": "suv",
+        "budget": 2400000
+      },
+      "actual": {
+        "action": "search_inventory",
+        "budget": 2400000,
+        "body": "suv"
+      },
+      "ms": 2918.2
+    },
+    {
+      "id": "drive_context",
+      "passed": true,
+      "expected": {
+        "action": "offer_slots"
+      },
+      "actual": {
+        "action": "offer_slots"
+      },
+      "ms": 5663.0
+    },
+    {
+      "id": "unrelated",
+      "passed": true,
+      "expected": {
+        "action": "clarify"
+      },
+      "actual": {
+        "action": "clarify"
+      },
+      "ms": 7374.5
+    },
+    {
+      "id": "consent",
+      "passed": true,
+      "expected": {
+        "action": "confirm"
+      },
+      "actual": {
+        "action": "confirm"
+      },
+      "ms": 0.04
+    },
+    {
+      "id": "negative",
+      "passed": true,
+      "expected": {
+        "action": "cancel"
+      },
+      "actual": {
+        "action": "cancel"
+      },
+      "ms": 0.01
+    },
+    {
+      "id": "ambiguous_time",
+      "passed": true,
+      "expected": {
+        "action": "clarify"
+      },
+      "actual": {
+        "action": "clarify"
+      },
+      "ms": 2538.56
+    },
+    {
+      "id": "exact_slot",
+      "passed": true,
+      "expected": {
+        "action": "select_slot",
+        "slot": "2027-01-03 15:00"
+      },
+      "actual": {
+        "action": "select_slot",
+        "slot": "2027-01-03 15:00"
+      },
+      "ms": 0.03
+    },
+    {
+      "id": "paraphrase_viewing",
+      "passed": true,
+      "expected": {
+        "action": "offer_slots"
+      },
+      "actual": {
+        "action": "offer_slots"
+      },
+      "ms": 1852.06
+    },
+    {
+      "id": "paraphrase_stock",
+      "passed": true,
+      "expected": {
+        "action": "search_inventory"
+      },
+      "actual": {
+        "action": "search_inventory"
+      },
+      "ms": 2821.88
+    },
+    {
+      "id": "no_decision",
+      "passed": false,
+      "expected": {
+        "action": "clarify"
+      },
+      "actual": {
+        "action": "search_inventory"
+      },
+      "ms": 2720.82
+    }
+  ]
+}

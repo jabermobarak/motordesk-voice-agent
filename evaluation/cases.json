@@ -1,0 +1,125 @@
+[
+  {
+    "id": "model_ru",
+    "text": "Есть Toyota Camry?",
+    "action": "search_inventory",
+    "car": "camry"
+  },
+  {
+    "id": "budget_sedan",
+    "text": "Какие седаны есть до 2,3 млн?",
+    "action": "search_inventory",
+    "body": "sedan",
+    "budget": 2300000
+  },
+  {
+    "id": "suv_cap",
+    "text": "Ищу кроссовер до 2 миллионов",
+    "action": "search_inventory",
+    "body": "suv",
+    "budget": 2000000
+  },
+  {
+    "id": "budget_digits",
+    "text": "Покажи машины до 1 500 000",
+    "action": "search_inventory",
+    "budget": 1500000
+  },
+  {
+    "id": "catalog_ru",
+    "text": "Покажите автомобили в наличии.",
+    "action": "search_inventory"
+  },
+  {
+    "id": "drive_kia",
+    "text": "Хочу записаться на тест-драйв Kia K5",
+    "action": "offer_slots",
+    "car": "k5"
+  },
+  {
+    "id": "drive_vesta",
+    "text": "Можно тест-драйв Лады Веста?",
+    "action": "offer_slots",
+    "car": "vesta"
+  },
+  {
+    "id": "model_alias",
+    "text": "Интересует Тигуан",
+    "action": "search_inventory",
+    "car": "tiguan"
+  },
+  {
+    "id": "suv_en",
+    "text": "Any SUV under 2.4 million?",
+    "action": "search_inventory",
+    "body": "suv",
+    "budget": 2400000
+  },
+  {
+    "id": "drive_context",
+    "text": "Хочу записаться на тест-драйв",
+    "state": {
+      "phase": "browsing",
+      "car": "camry"
+    },
+    "action": "offer_slots"
+  },
+  {
+    "id": "unrelated",
+    "text": "Какая погода в Москве?",
+    "action": "clarify"
+  },
+  {
+    "id": "consent",
+    "text": "Да, подтверждаю",
+    "action": "confirm"
+  },
+  {
+    "id": "negative",
+    "text": "Не подтверждаю",
+    "action": "cancel"
+  },
+  {
+    "id": "ambiguous_time",
+    "state": {
+      "phase": "selecting",
+      "slots": [
+        "2027-01-03 15:00",
+        "2027-01-04 15:00"
+      ]
+    },
+    "text": "В 15:00",
+    "action": "clarify"
+  },
+  {
+    "id": "exact_slot",
+    "state": {
+      "phase": "selecting",
+      "slots": [
+        "2027-01-03 15:00"
+      ]
+    },
+    "text": "2027-01-03 15:00",
+    "action": "select_slot",
+    "slot": "2027-01-03 15:00"
+  },
+  {
+    "id": "paraphrase_viewing",
+    "text": "Можно приехать посмотреть эту машину и прокатиться?",
+    "state": {
+      "phase": "browsing",
+      "car": "k5"
+    },
+    "action": "offer_slots"
+  },
+  {
+    "id": "paraphrase_stock",
+    "text": "Что сейчас продаётся в вашем салоне?",
+    "action": "search_inventory"
+  },
+  {
+    "id": "no_decision",
+    "text": "Спасибо, я ещё подумаю.",
+    "action": "clarify"
+  }
+]

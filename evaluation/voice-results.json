@@ -1,0 +1,64 @@
+{
+  "whisper": "small",
+  "router": "local rules",
+  "tool_matches": 4,
+  "total": 5,
+  "word_error_rate": 0.35,
+  "cases": [
+    {
+      "file": "ru-0.wav",
+      "noise_pcm_std": 0,
+      "reference": "Покажите автомобили в наличии.",
+      "transcript": "Покажите автомобили в наличии.",
+      "expected": "search_inventory",
+      "tool": "search_inventory",
+      "asr_ms": 2811,
+      "edits": 0,
+      "words": 4
+    },
+    {
+      "file": "ru-1.wav",
+      "noise_pcm_std": 0,
+      "reference": "Хочу записаться на тест-драйв.",
+      "transcript": "Хочу записаться на тес-траев.",
+      "expected": "offer_slots",
+      "tool": "offer_slots",
+      "asr_ms": 1288,
+      "edits": 2,
+      "words": 5
+    },
+    {
+      "file": "ru-2.wav",
+      "noise_pcm_std": 0,
+      "reference": "Меня интересуют седаны.",
+      "transcript": "Меня интересуют все данные.",
+      "expected": "search_inventory",
+      "tool": "clarify",
+      "asr_ms": 1259,
+      "edits": 2,
+      "words": 3
+    },
+    {
+      "file": "ru-0.wav",
+      "noise_pcm_std": 450,
+      "reference": "Покажите автомобили в наличии.",
+      "transcript": "Покажите автомобили в наличии.",
+      "expected": "search_inventory",
+      "tool": "search_inventory",
+      "asr_ms": 1347,
+      "edits": 0,
+      "words": 4
+    },
+    {
+      "file": "inventory-ru.wav",
+      "noise_pcm_std": 0,
+      "reference": "Покажите автомобили в наличии.",
+      "transcript": "Покажите автомобильное си...",
+      "expected": "search_inventory",
+      "tool": "search_inventory",
+      "asr_ms": 1277,
+      "edits": 3,
+      "words": 4
+    }
+  ]
+}
