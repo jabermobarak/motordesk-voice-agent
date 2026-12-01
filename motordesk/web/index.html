@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>MotorDesk · Agent workspace</title>
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <header>
+      <div class="brand"><i aria-hidden="true">≋</i> MotorDesk</div>
+      <span class="division">/</span
+      ><span class="topname">Dealer operations</span>
+      <div class="conn"><b></b> <span id="connection">Connecting</span></div>
+    </header>
+    <main>
+      <div class="heading">
+        <div>
+          <div class="over">DEALERSHIP OPERATIONS</div>
+          <h1>Agent workspace<span>.</span></h1>
+        </div>
+        <button id="new" class="secondary">＋ New session</button>
+      </div>
+      <nav aria-label="Workspace views">
+        <button data-tab="desk" class="active">Conversation</button
+        ><button data-tab="crm">CRM record</button
+        ><button data-tab="stock">Vehicle inventory</button>
+      </nav>
+      <section id="desk" class="view">
+        <div class="grid">
+          <article class="card dialogue">
+            <div class="cardhead">
+              <div>
+                <div class="over">OPERATOR DESK</div>
+                <h2>Conversation</h2>
+              </div>
+              <span class="tag" id="sessiontag">—</span>
+            </div>
+            <div class="scroll" id="turns" aria-live="polite"></div>
+            <div class="composer">
+              <div id="options"></div>
+              <form id="sendform">
+                <input
+                  id="message"
+                  aria-label="Customer message"
+                  placeholder="Напишите сообщение…"
+                  maxlength="1600"
+                  required
+                /><button id="send" class="dark" aria-label="Send message">
+                  Send ↗
+                </button>
+              </form>
+              <div class="controls">
+                <button id="mic" class="sub">◉ Start microphone</button
+                ><label
+                  ><input id="speak" type="checkbox" checked /> Speak voice
+                  replies</label
+                >
+              </div>
+            </div>
+          </article>
+          <aside>
+            <section class="signal">
+              <div class="over">VOICE PIPELINE</div>
+              <h2>Audio monitor</h2>
+              <canvas
+                id="wave"
+                width="640"
+                height="100"
+                aria-label="Live microphone level"
+              ></canvas>
+              <div class="signalmeta">
+                <span id="audioState">Microphone idle</span
+                ><span>16 kHz · PCM</span>
+              </div>
+            </section>
+            <section class="card trace">
+              <div class="cardhead">
+                <div>
+                  <div class="over">AGENT RUNTIME</div>
+                  <h2>Tool trace</h2>
+                </div>
+                <span id="tracecount" class="tag">0 calls</span>
+              </div>
+              <div id="trace"></div>
+            </section>
+          </aside>
+        </div>
+      </section>
+      <section id="crm" class="view" hidden>
+        <div class="card wide">
+          <div class="cardhead">
+            <div>
+              <div class="over">SESSION RECORD</div>
+              <h2>CRM summary</h2>
+            </div>
+            <span class="tag" id="stage"></span>
+          </div>
+          <div id="record"></div>
+        </div>
+      </section>
+      <section id="stock" class="view" hidden>
+        <div class="card wide">
+          <div class="cardhead">
+            <div>
+              <div class="over">LOCAL CATALOG</div>
+              <h2>Vehicle inventory</h2>
+            </div>
+            <span class="tag">Demo stock</span>
+          </div>
+          <div id="catalog"></div>
+        </div>
+      </section>
+      <div id="status" role="status"></div>
+      <footer>
+        <span>MotorDesk / Dealer voice assistant</span
+        ><span id="runtime"></span>
+      </footer>
+    </main>
+    <script type="module" src="/app.js"></script>
+  </body>
+</html>
